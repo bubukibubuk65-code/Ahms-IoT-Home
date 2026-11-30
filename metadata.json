@@ -1,0 +1,6 @@
+{
+  "name": "CircuitTwin",
+  "description": "Interactive IoT Development and Learning Platform with synchronized circuit simulation and real-world digital twin demonstrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
